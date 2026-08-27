@@ -28,7 +28,7 @@ Caret continuation joins command across multiple lines
   (cmd
     (string)
     (argument_list
-      (argument_value)
+      (command_option)
       (variable_reference)
       (variable_reference))))
 

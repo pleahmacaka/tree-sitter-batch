@@ -1,0 +1,115 @@
+================
+Unix-style long option with value
+================
+
+winget install --id=Figma.Figma -e
+
+---
+
+(program
+  (cmd
+    (command_name)
+    (argument_list
+      (argument_value)
+      (option
+        (command_option)
+        (option_separator)
+        (option_value))
+      (command_option))))
+
+================
+Unix-style long option with hyphens
+================
+
+winget install --accept-package-agreements
+
+---
+
+(program
+  (cmd
+    (command_name)
+    (argument_list
+      (argument_value)
+      (command_option))))
+
+================
+Unix-style short option
+================
+
+ping -n 5 localhost
+
+---
+
+(program
+  (cmd
+    (command_name)
+    (argument_list
+      (command_option)
+      (argument_value)
+      (argument_value))))
+
+================
+DOS option with colon-separated value
+================
+
+findstr /C:"pattern" file.txt
+
+---
+
+(program
+  (cmd
+    (command_name)
+    (argument_list
+      (option
+        (command_option)
+        (option_separator))
+      (string)
+      (argument_value))))
+
+================
+DOS option with colon-separated bare value
+================
+
+robocopy src dst /LOG:build.log
+
+---
+
+(program
+  (cmd
+    (command_name)
+    (argument_list
+      (argument_value)
+      (argument_value)
+      (option
+        (command_option)
+        (option_separator)
+        (option_value)))))
+
+================
+Negative number is not an option
+================
+
+seek -5
+
+---
+
+(program
+  (cmd
+    (command_name)
+    (argument_list
+      (argument_value))))
+
+================
+Bare double dash is not an option
+================
+
+git log --
+
+---
+
+(program
+  (cmd
+    (command_name)
+    (argument_list
+      (argument_value)
+      (argument_value))))

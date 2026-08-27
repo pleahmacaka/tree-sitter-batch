@@ -321,7 +321,7 @@ call mvn clean package -q || echo failed
       (argument_list
         (argument_value)
         (argument_value)
-        (argument_value)))
+        (command_option)))
     (cmd
       (command_name)
       (argument_list

@@ -10,8 +10,8 @@ Command name starting with digit
   (cmd
     (command_name)
     (argument_list
-      (argument_value)
-      (argument_value))))
+      (command_option)
+      (command_option))))
 
 ================
 Command name starting with digit after redirect
@@ -30,4 +30,4 @@ Command name starting with digit after redirect
     (cmd
       (command_name)
       (argument_list
-        (argument_value)))))
+        (command_option)))))

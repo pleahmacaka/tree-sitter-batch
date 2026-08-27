@@ -55,6 +55,8 @@
 
 ; Command options/flags
 (command_option) @constant
+(option_separator) @operator
+(option_value) @string
 
 ; Argument values
 (argument_value) @string

@@ -16,6 +16,10 @@
           "named": true
         },
         {
+          "type": "option",
+          "named": true
+        },
+        {
           "type": "paren_expression",
           "named": true
         },
@@ -715,6 +719,29 @@
     }
   },
   {
+    "type": "option",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "command_option",
+          "named": true
+        },
+        {
+          "type": "option_separator",
+          "named": true
+        },
+        {
+          "type": "option_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "paren_expression",
     "named": true,
     "fields": {},
@@ -728,6 +755,10 @@
         },
         {
           "type": "command_option",
+          "named": true
+        },
+        {
+          "type": "option",
           "named": true
         },
         {
@@ -1205,6 +1236,14 @@
   },
   {
     "type": "label",
+    "named": true
+  },
+  {
+    "type": "option_separator",
+    "named": true
+  },
+  {
+    "type": "option_value",
     "named": true
   },
   {
